@@ -1,0 +1,6 @@
+{
+  "name": "Drinking Water Reminder",
+  "description": "A cross-platform drinking water reminder application featuring hourly camera-proof verification, alarms, local privacy storage, and Indian multilingual support.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
